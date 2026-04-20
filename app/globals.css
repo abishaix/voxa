@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Caveat:wght@600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #f2ede4;
+  color: #1a1814;
+}
+
+@layer components {
+  .label {
+    @apply text-xs font-semibold uppercase tracking-widest text-ink-3;
+  }
+
+  .display {
+    @apply font-serif font-medium tracking-tight leading-snug;
+  }
+
+  .display em {
+    @apply font-serif not-italic font-normal text-terra;
+  }
+
+  .phone {
+    @apply w-80 rounded-[44px] bg-black p-2.5 shadow-2xl relative;
+  }
+
+  .phone-screen {
+    @apply w-full h-full rounded-[34px] overflow-hidden flex flex-col bg-paper text-ink;
+  }
+
+  .notch {
+    @apply absolute top-2.5 left-1/2 -translate-x-1/2 w-24 h-[22px] bg-black rounded-full z-10;
+  }
+
+  .status-bar {
+    @apply flex justify-between items-center px-6 py-3 text-sm font-semibold flex-shrink-0 text-ink;
+  }
+
+  .body {
+    @apply flex-1 px-[22px] overflow-y-auto flex flex-col gap-[14px] pb-[18px];
+  }
+
+  .footbar {
+    @apply px-[22px] py-[22px] border-t border-rule flex gap-2 flex-shrink-0 bg-paper;
+  }
+
+  .btn {
+    @apply flex-1 py-3 px-3 rounded-3.5 font-semibold text-lg text-center font-sans;
+  }
+
+  .btn-primary {
+    @apply btn bg-ink text-paper;
+  }
+
+  .btn-ghost {
+    @apply btn bg-transparent text-ink border border-rule flex-none w-14;
+  }
+
+  .card {
+    @apply bg-white border border-rule rounded-2xl p-3.5;
+  }
+
+  .card-kraft {
+    @apply bg-kraft border-kraft-dark;
+  }
+
+  .card-kraft .label {
+    @apply text-kraft-text;
+  }
+
+  .card-blush {
+    @apply bg-accent-soft border-blush;
+  }
+
+  .card-blush .label {
+    @apply text-terra;
+  }
+
+  .chip {
+    @apply px-3 py-1.5 rounded-full bg-white border border-rule text-sm text-ink font-medium;
+  }
+
+  .chip-on {
+    @apply bg-terra text-paper border-terra;
+  }
+
+  .mode-tab {
+    @apply text-xs font-medium px-3 py-1.5 rounded-full bg-transparent border border-rule text-ink-2;
+  }
+
+  .mode-tab-active {
+    @apply bg-ink text-paper border-ink;
+  }
+}
